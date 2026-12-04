@@ -196,7 +196,6 @@ export function gcd(a: number, b: number): {gcd: number, x: number, y: number} {
     return { gcd: a1, x, y }
 }
 
-
 /** comment generate with copilot
  * Calculates the greatest common divisor of two integers.
  * @param a First integer.

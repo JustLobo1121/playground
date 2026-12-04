@@ -17,6 +17,7 @@ const navigation: NavigationItem[] = [
         { name: "Caesar Encoder", href: "/caesarencoder"},
         { name: "XOR logic gate", href: "/xorlogic"},
         { name: "Key pair", href: "/keypair"},
+        { name: "Aes Encoder", href: "/aes"}
     ]},
     { name: "Starters", subItems: [
         { name: "Key pair(fixed public/private key)", href: "/keypairfixed"},

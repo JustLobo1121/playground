@@ -22,14 +22,14 @@ function BinaryTranslate() {
                 <div className="flex flex-col gap-2">
                     <h2 className="text-sm font-bold tracking-wider uppercase text-gray-500 dark:text-gray-400">Input</h2>
                     <input type="text" onChange={handleInputToBinaryOnChange}
-                        placeholder="Ingresa los caracteres aquí..."
+                        placeholder="Enter characters here..."
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-all"
                     />
                 </div>
                 <div className="flex flex-col gap-2">
                     <h2 className="text-sm font-bold tracking-wider uppercase text-gray-500 dark:text-gray-400">Output</h2>
                     <textarea readOnly value={outputText} 
-                        placeholder="El resultado binario aparecerá aquí..."
+                        placeholder="The binary result will appear here..."
                         className="w-full h-40 px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-900 text-gray-600 dark:text-gray-300 resize-none cursor-not-allowed focus:outline-none font-mono"
                     ></textarea>
                 </div>
@@ -41,14 +41,14 @@ function BinaryTranslate() {
                 <div className="flex flex-col gap-2">
                     <h2 className="text-sm font-bold tracking-wider uppercase text-gray-500 dark:text-gray-400">Input</h2>
                     <input type="text" onChange={handleInputToCharOnChange}
-                        placeholder="Ingresa los caracteres aquí..."
+                        placeholder="Enter characters here..."
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400 transition-all"
                     />
                 </div>
                 <div className="flex flex-col gap-2">
                     <h2 className="text-sm font-bold tracking-wider uppercase text-gray-500 dark:text-gray-400">Output</h2>
                     <textarea readOnly value={outputTextChar} 
-                        placeholder="El resultado binario aparecerá aquí..."
+                        placeholder="The character result will appear here..."
                         className="w-full h-40 px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-900 text-gray-600 dark:text-gray-300 resize-none cursor-not-allowed focus:outline-none font-mono"
                     ></textarea>
                 </div>

@@ -1,6 +1,6 @@
-import react from 'react';
-import { BrowserRouter } from 'react-router-dom';
-import Navbar from "./modules/Navbar";
+import react from 'react'
+import { BrowserRouter } from 'react-router-dom'
+import Navbar from "./modules/Navbar"
 import RoutesTs from "./routes/RoutesTs"
 const App: React.FC = () => {
   return (

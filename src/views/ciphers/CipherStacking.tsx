@@ -1,6 +1,8 @@
-import { CipherLayerCard } from "../../components/Cards";
-import { detectBinary, caesarCipher, charToBinary, binaryToChar, hexaXor_encoder, hexToBinary, caesarDecipher, xor_encoder, rsaEncrypt, rsaDecrypt,} from "../../components/utils";
-import { useState } from "react";
+import { CipherLayerCard } from "../../components/Cards"
+import {
+    detectBinary, caesarCipher, charToBinary, binaryToChar, hexaXor_encoder, hexToBinary, caesarDecipher, xor_encoder, rsaEncrypt, rsaDecrypt,
+} from "../../components/utils"
+import { useState } from "react"
 
 type CipherLayer = {
     id: number;
@@ -55,7 +57,7 @@ function CipherStacking() {
     const handleUpdateLayer = (id: number | string, newconfig: CipherLayer["config"]) => {
         setLayers(prevLayers => {
             return prevLayers.map(layer => {
-                if (String(layer.id) === String(id)) return {...layer, config: newconfig}
+                if (String(layer.id) === String(id)) return { ...layer, config: newconfig }
                 return layer
             })
         })
@@ -100,15 +102,15 @@ function CipherStacking() {
                     text = String(caesarDecipher(text, layer.config.shift))
                 }
             }
-        
+
             if (layer.type === "XOR" && "key" in layer.config) {
-                let ti = hexToBinary(text); 
+                let ti = hexToBinary(text);
                 let tk = charToBinary(layer.config.key);
                 let resultBinary = xor_encoder(ti, tk);
-            
+
                 text = binaryToChar(resultBinary);
             }
-            
+
             if ((layer.type === "KEYPAIR" || layer.type === "KEYPAIRFIXED") && "e" in layer.config && "d" in layer.config && "n" in layer.config) {
                 const values = text.split(',').map((value) => value.trim());
                 const numbers = values.map(Number);
@@ -165,7 +167,7 @@ function CipherStacking() {
                                 <input
                                     type="text"
                                     onChange={(e) => setInputText(e.target.value)}
-                                    placeholder="Mensaje a procesar..."
+                                    placeholder="Message to process..."
                                     className="w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"
                                 />
                             </div>

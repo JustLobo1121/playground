@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { gcd, mdc, rsaDecrypt, rsaEncrypt } from "../../components/utils";
+import React, { useState } from "react"
+import { gcd, mdc, rsaDecrypt, rsaEncrypt } from "../../components/utils"
 
 function KeypairEncoder() {
     const [primes, setPrimes] = useState("");
@@ -241,7 +241,7 @@ function KeypairEncoder() {
                         {decryptedText && (
                             <div className="w-full p-4 rounded-lg bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 text-green-800 dark:text-green-400 flex items-center shadow-sm">
                                 <span>
-                                    <strong className="mr-2">Resultado: {decryptedText}</strong> 
+                                    <strong className="mr-2">Result: {decryptedText}</strong> 
                                 </span>
                             </div>
                         )}
@@ -294,7 +294,7 @@ function KeypairEncoder() {
                         {decryptedText && (
                             <div className="w-full p-4 rounded-lg bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 text-green-800 dark:text-green-400 flex items-center shadow-sm">
                                 <span>
-                                    <strong className="mr-2">Resultado: {decryptedText}</strong> 
+                                    <strong className="mr-2">Result: {decryptedText}</strong> 
                                 </span>
                             </div>
                         )}

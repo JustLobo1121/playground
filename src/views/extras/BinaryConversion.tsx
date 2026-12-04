@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { numToBinary } from "../../components/utils";
+import { useState } from "react"
+import { numToBinary } from "../../components/utils"
 
 function BinaryConversion() {
 	const [Test128,setTest128] = useState(0)
