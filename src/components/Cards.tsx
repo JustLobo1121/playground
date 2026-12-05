@@ -178,11 +178,6 @@ export function CipherLayerCard({ layer, onUpdateConfig, onChangeType, onDelete 
                     Eliminar
                 </button>
             </div>
-            
-            {/* 
-                ATENCIÓN AL CAMBIO AQUÍ: 
-                Eliminamos md:flex-row para que componentes anchos (como KeypairConfig) puedan usar el 100% del ancho del Card.
-            */}
             <div className="p-4 flex flex-col gap-6 w-full">
                 {layer.type === 'CAESAR' && (
                     <CaesarConfig config={layer.config} change={onUpdateConfig} />

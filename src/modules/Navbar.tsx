@@ -17,9 +17,10 @@ const navigation: NavigationItem[] = [
         { name: "Caesar Encoder", href: "/caesarencoder"},
         { name: "XOR logic gate", href: "/xorlogic"},
         { name: "Key pair", href: "/keypair"},
-        { name: "Aes Encoder", href: "/aes"}
+        { name: "Aes Encoder", href: "/aes"},
+        { name: "Enigma Encoder", href: "/enigma"},
     ]},
-    { name: "Starters", subItems: [
+    { name: "Starters of ciphers", subItems: [
         { name: "Key pair(fixed public/private key)", href: "/keypairfixed"},
         { name: "Advance Encryption Standar(fixed state)", href: "/aesfixed" },
     ]},
@@ -29,7 +30,7 @@ const navigation: NavigationItem[] = [
 function Navbar() {
     const linkStyles = ({ isActive }: { isActive: boolean }) =>
         `px-3 py-2 rounded-md text-sm font-medium transition-colors ${ isActive ? 'bg-blue-600 text-white' : 'text-gray-300 hover:bg-gray-700 hover:text-white'
-    }`;
+    }`
     return (
         <header>
             <nav className="shadow-lg w-full top-0 z-50 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
